@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 13 | 9 | 0 | 1 | 13 |
-| last60d | 2026-09-30 | 7 | 32 | 15 | 0 | 2 | 37 |
-| 90d | 2026-08-31 | 10 | 60 | 16 | 0 | 2 | 63 |
-| last180d | 2026-06-02 | 22 | 147 | 17 | 0 | 3 | 166 |
-| 360d | 2025-12-04 | 31 | 308 | 19 | 0 | 3 | 364 |
-| last720d | 2024-12-09 | 67 | 828 | 20 | 4 | 7 | 837 |
+| 30d | 2026-10-31 | 4 | 11 | 9 | 0 | 1 | 13 |
+| last60d | 2026-10-01 | 7 | 32 | 15 | 0 | 2 | 37 |
+| 90d | 2026-09-01 | 10 | 60 | 16 | 0 | 2 | 63 |
+| last180d | 2026-06-03 | 22 | 145 | 17 | 0 | 3 | 166 |
+| 360d | 2025-12-05 | 31 | 305 | 19 | 0 | 3 | 364 |
+| last720d | 2024-12-10 | 67 | 824 | 20 | 4 | 7 | 835 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:21:01Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:11:36Z._
