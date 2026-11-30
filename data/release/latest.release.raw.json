@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 123873223,
       "digest": "sha256:2feae97e9d78c13646a41861d37d09aa39fc1d33f518201025ba31ea60012739",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-11-24T09:29:50Z",
       "updated_at": "2026-11-24T09:29:55Z",
       "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.5/kots_darwin_all.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 63784724,
       "digest": "sha256:06679c325b0e172330c82f8a93f9eaccd34fa5a15703a541ef87c8d606b55d9c",
-      "download_count": 3878,
+      "download_count": 4216,
       "created_at": "2026-11-24T09:29:50Z",
       "updated_at": "2026-11-24T09:29:53Z",
       "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.5/kots_linux_amd64.tar.gz"
