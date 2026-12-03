@@ -18,8 +18,8 @@ Total: **267,096** lines of code across **2454** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 154,136 | 5,300 | 20,030 | 778 |
-| Yaml | 40,897 | 1,627 | 928 | 1380 |
+| Go | 154,137 | 5,300 | 20,030 | 778 |
+| Yaml | 40,896 | 1,627 | 928 | 1380 |
 | Tsx | 23,395 | 349 | 1,576 | 103 |
 | Jsx | 19,782 | 101 | 1,088 | 114 |
 | Sass | 8,126 | 316 | 915 | 79 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.134.5` (2026-11-24)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 951 · **Forks**: 99 · **Open issues**: 244 · **Contributors**: 94
+- **Stars**: 950 · **Forks**: 99 · **Open issues**: 244 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 743 · **Merged PRs**: 4619 · **Open PRs**: 13 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10231
+- **Releases**: 743 · **Merged PRs**: 4621 · **Open PRs**: 11 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10233
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 4 | 12 | 5 | 0 | 1 | 14 |
-| last60d | 2026-10-02 | 7 | 31 | 8 | 0 | 2 | 38 |
-| 90d | 2026-09-02 | 10 | 60 | 8 | 0 | 2 | 64 |
-| last180d | 2026-06-04 | 22 | 146 | 10 | 0 | 3 | 167 |
-| 360d | 2025-12-06 | 30 | 305 | 12 | 0 | 3 | 365 |
-| last720d | 2024-12-11 | 67 | 823 | 13 | 4 | 7 | 832 |
+| 30d | 2026-11-03 | 4 | 14 | 3 | 0 | 1 | 16 |
+| last60d | 2026-10-04 | 7 | 33 | 6 | 0 | 2 | 40 |
+| 90d | 2026-09-04 | 10 | 58 | 6 | 0 | 2 | 66 |
+| last180d | 2026-06-06 | 22 | 146 | 8 | 0 | 3 | 169 |
+| 360d | 2025-12-08 | 30 | 306 | 10 | 0 | 3 | 367 |
+| last720d | 2024-12-13 | 66 | 820 | 11 | 4 | 7 | 828 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:18Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:26:50Z._
