@@ -14,13 +14,13 @@ x install kots
 
 ## Code insight
 
-Total: **267,096** lines of code across **2454** files in the top 5 languages.
+Total: **267,182** lines of code across **2455** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 154,137 | 5,300 | 20,030 | 778 |
+| Go | 154,220 | 5,300 | 20,037 | 779 |
 | Yaml | 40,896 | 1,627 | 928 | 1380 |
-| Tsx | 23,395 | 349 | 1,576 | 103 |
+| Tsx | 23,398 | 349 | 1,576 | 103 |
 | Jsx | 19,782 | 101 | 1,088 | 114 |
 | Sass | 8,126 | 316 | 915 | 79 |
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.134.5` (2026-11-24)
-- **Last commit**: 2026-12-05
+- **Latest**: `v1.134.6` (2026-11-24)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 950 · **Forks**: 101 · **Open issues**: 244 · **Contributors**: 94
+- **Stars**: 950 · **Forks**: 101 · **Open issues**: 244 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 743 · **Merged PRs**: 4623 · **Open PRs**: 33 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10235
+- **Releases**: 744 · **Merged PRs**: 4628 · **Open PRs**: 28 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 11 | 28 | 0 | 1 | 10 |
-| last60d | 2026-10-17 | 7 | 33 | 31 | 0 | 2 | 37 |
-| 90d | 2026-09-17 | 8 | 45 | 31 | 0 | 2 | 47 |
-| last180d | 2026-06-19 | 22 | 139 | 33 | 0 | 2 | 155 |
-| 360d | 2025-12-21 | 30 | 294 | 33 | 0 | 3 | 355 |
-| last720d | 2024-12-26 | 65 | 806 | 33 | 3 | 7 | 816 |
+| 30d | 2026-11-17 | 3 | 15 | 24 | 0 | 1 | 21 |
+| last60d | 2026-10-18 | 8 | 36 | 27 | 0 | 2 | 48 |
+| 90d | 2026-09-18 | 9 | 45 | 27 | 0 | 2 | 58 |
+| last180d | 2026-06-20 | 23 | 140 | 28 | 0 | 2 | 166 |
+| 360d | 2025-12-22 | 31 | 299 | 28 | 0 | 3 | 366 |
+| last720d | 2024-12-27 | 66 | 810 | 28 | 3 | 7 | 821 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:27:19Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:21:25Z._
