@@ -42,8 +42,8 @@ x install kots
 
 ## 发布
 
-- **最新版本**: `v1.134.7` (2026-12-17)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v1.134.8` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 6 个
 
 ## 流行度
@@ -52,29 +52,29 @@ x install kots
 
 ## 累计统计
 
-- **发布数**: 745 · **已合并 PR**: 4630 · **开放 PR**: 30 · **已关闭 issue**: 135 · **开放 issue**: 109 · **提交数**: 10242
+- **发布数**: 746 · **已合并 PR**: 4631 · **开放 PR**: 29 · **已关闭 issue**: 135 · **开放 issue**: 109 · **提交数**: 10243
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 11 | 26 | 0 | 0 | 18 |
-| last60d | 2026-10-23 | 9 | 30 | 29 | 0 | 2 | 36 |
-| 90d | 2026-09-23 | 9 | 45 | 29 | 0 | 2 | 57 |
-| last180d | 2026-06-25 | 24 | 139 | 30 | 0 | 2 | 162 |
-| 360d | 2025-12-27 | 32 | 298 | 30 | 0 | 3 | 364 |
-| last720d | 2025-01-01 | 67 | 809 | 30 | 3 | 7 | 821 |
+| 30d | 2026-11-23 | 4 | 11 | 25 | 0 | 0 | 19 |
+| last60d | 2026-10-24 | 9 | 29 | 26 | 0 | 2 | 37 |
+| 90d | 2026-09-24 | 10 | 46 | 28 | 0 | 2 | 58 |
+| last180d | 2026-06-26 | 24 | 140 | 29 | 0 | 2 | 163 |
+| 360d | 2025-12-28 | 33 | 299 | 29 | 0 | 3 | 365 |
+| last720d | 2025-01-02 | 68 | 809 | 29 | 3 | 7 | 822 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kotsadm-nominio.tar.gz) | 982.6 MiB | `native/unknown` |
-| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
-| [kots_1.134.7_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_1.134.7_checksums.txt) | 269 B | `other` |
-| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_darwin_all.tar.gz) | 118.1 MiB | `native/darwin/x64` |
-| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_amd64.tar.gz) | 60.8 MiB | `native/linux/x64` |
-| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_arm64.tar.gz) | 55.5 MiB | `native/linux/arm64` |
+| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm-nominio.tar.gz) | 984.4 MiB | `native/unknown` |
+| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
+| [kots_1.134.8_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_1.134.8_checksums.txt) | 269 B | `other` |
+| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_darwin_all.tar.gz) | 118.7 MiB | `native/darwin/x64` |
+| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_amd64.tar.gz) | 61.1 MiB | `native/linux/x64` |
+| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_arm64.tar.gz) | 55.8 MiB | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ kots 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:35:44Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:38:14Z._

@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.134.7` (2026-12-17)
-- **Last commit**: 2026-12-21
+- **Latest**: `v1.134.8` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,29 +52,29 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 745 · **Merged PRs**: 4630 · **Open PRs**: 30 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10242
+- **Releases**: 746 · **Merged PRs**: 4631 · **Open PRs**: 29 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10243
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 11 | 26 | 0 | 0 | 18 |
-| last60d | 2026-10-23 | 9 | 30 | 29 | 0 | 2 | 36 |
-| 90d | 2026-09-23 | 9 | 45 | 29 | 0 | 2 | 57 |
-| last180d | 2026-06-25 | 24 | 139 | 30 | 0 | 2 | 162 |
-| 360d | 2025-12-27 | 32 | 298 | 30 | 0 | 3 | 364 |
-| last720d | 2025-01-01 | 67 | 809 | 30 | 3 | 7 | 821 |
+| 30d | 2026-11-23 | 4 | 11 | 25 | 0 | 0 | 19 |
+| last60d | 2026-10-24 | 9 | 29 | 26 | 0 | 2 | 37 |
+| 90d | 2026-09-24 | 10 | 46 | 28 | 0 | 2 | 58 |
+| last180d | 2026-06-26 | 24 | 140 | 29 | 0 | 2 | 163 |
+| 360d | 2025-12-28 | 33 | 299 | 29 | 0 | 3 | 365 |
+| last720d | 2025-01-02 | 68 | 809 | 29 | 3 | 7 | 822 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kotsadm-nominio.tar.gz) | 982.6 MiB | `native/unknown` |
-| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
-| [kots_1.134.7_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_1.134.7_checksums.txt) | 269 B | `other` |
-| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_darwin_all.tar.gz) | 118.1 MiB | `native/darwin/x64` |
-| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_amd64.tar.gz) | 60.8 MiB | `native/linux/x64` |
-| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.7/kots_linux_arm64.tar.gz) | 55.5 MiB | `native/linux/arm64` |
+| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm-nominio.tar.gz) | 984.4 MiB | `native/unknown` |
+| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
+| [kots_1.134.8_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_1.134.8_checksums.txt) | 269 B | `other` |
+| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_darwin_all.tar.gz) | 118.7 MiB | `native/darwin/x64` |
+| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_amd64.tar.gz) | 61.1 MiB | `native/linux/x64` |
+| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_arm64.tar.gz) | 55.8 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:44Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:38:13Z._
