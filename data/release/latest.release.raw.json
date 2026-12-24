@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/replicatedhq/kots/releases/493588797",
-  "assets_url": "https://api.github.com/repos/replicatedhq/kots/releases/493588797/assets",
-  "upload_url": "https://uploads.github.com/repos/replicatedhq/kots/releases/493588797/assets{?name,label}",
-  "html_url": "https://github.com/replicatedhq/kots/releases/tag/v1.134.8",
-  "id": 493588797,
+  "url": "https://api.github.com/repos/replicatedhq/kots/releases/495234037",
+  "assets_url": "https://api.github.com/repos/replicatedhq/kots/releases/495234037/assets",
+  "upload_url": "https://uploads.github.com/repos/replicatedhq/kots/releases/495234037/assets{?name,label}",
+  "html_url": "https://github.com/replicatedhq/kots/releases/tag/v1.134.9",
+  "id": 495234037,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOC9pON84da5E9",
-  "tag_name": "v1.134.8",
+  "node_id": "RE_kwDOC9pON84dhKv1",
+  "tag_name": "v1.134.9",
   "target_commitish": "main",
-  "name": "v1.134.8",
+  "name": "v1.134.9",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-22T21:28:01Z",
-  "updated_at": "2026-12-22T21:59:07Z",
-  "published_at": "2026-12-22T21:51:20Z",
+  "created_at": "2026-12-23T20:41:47Z",
+  "updated_at": "2026-12-23T21:16:18Z",
+  "published_at": "2026-12-23T21:07:55Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924145130",
-      "id": 924145130,
-      "node_id": "RA_kwDOC9pON843FVXq",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930497163",
+      "id": 930497163,
+      "node_id": "RA_kwDOC9pON843dkKL",
       "name": "kotsadm-nominio.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 1032261660,
-      "digest": "sha256:b35a054fda3a80db21e9d6e45dd3179898958af4e97eb6e476a01a96ddd74cc3",
-      "download_count": 1,
-      "created_at": "2026-12-22T21:55:06Z",
-      "updated_at": "2026-12-22T21:55:36Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm-nominio.tar.gz"
+      "size": 1032254159,
+      "digest": "sha256:99a3441f1d7a089d9e3d55777f0e6b4175364cece40afd0d9370b7dfe12a5ecf",
+      "download_count": 0,
+      "created_at": "2026-12-23T21:15:12Z",
+      "updated_at": "2026-12-23T21:15:45Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kotsadm-nominio.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924142915",
-      "id": 924142915,
-      "node_id": "RA_kwDOC9pON843FU1D",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930493926",
+      "id": 930493926,
+      "node_id": "RA_kwDOC9pON843djXm",
       "name": "kotsadm.tar.gz",
       "label": "",
       "uploader": {
@@ -101,18 +101,18 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 1148486064,
-      "digest": "sha256:aaeda4b524ad7526bbe29178f7d26e6ea85893745b38895ff3384429c90c1c5d",
-      "download_count": 3,
-      "created_at": "2026-12-22T21:54:34Z",
-      "updated_at": "2026-12-22T21:55:05Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm.tar.gz"
+      "size": 1148475658,
+      "digest": "sha256:4e1d6fad4271219fc79c1fa94e79107dbe02d16faaf4d1a0b849af16b109a9e8",
+      "download_count": 6,
+      "created_at": "2026-12-23T21:14:28Z",
+      "updated_at": "2026-12-23T21:15:10Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kotsadm.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924129548",
-      "id": 924129548,
-      "node_id": "RA_kwDOC9pON843FRkM",
-      "name": "kots_1.134.8_checksums.txt",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930463266",
+      "id": 930463266,
+      "node_id": "RA_kwDOC9pON843db4i",
+      "name": "kots_1.134.9_checksums.txt",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -138,16 +138,16 @@
       "content_type": "text/plain; charset=utf-8",
       "state": "uploaded",
       "size": 269,
-      "digest": "sha256:c11f82028bef5447103b31d89ab4594cb9bab6c53764e23ac41ae3ba64c19cab",
+      "digest": "sha256:5b24438f949ca54949be60bb3f402f6f2455959dcb6f595017285eed9a7f51b1",
       "download_count": 3,
-      "created_at": "2026-12-22T21:51:11Z",
-      "updated_at": "2026-12-22T21:51:12Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_1.134.8_checksums.txt"
+      "created_at": "2026-12-23T21:07:48Z",
+      "updated_at": "2026-12-23T21:07:49Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_1.134.9_checksums.txt"
     },
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924129544",
-      "id": 924129544,
-      "node_id": "RA_kwDOC9pON843FRkI",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930463273",
+      "id": 930463273,
+      "node_id": "RA_kwDOC9pON843db4p",
       "name": "kots_darwin_all.tar.gz",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 124489175,
-      "digest": "sha256:77b3810ed9aae3cac37c4a767a9c08c3d648e957bc161e9b60ea8f1059897442",
+      "size": 124519185,
+      "digest": "sha256:a29e241ca09f88b572ec9a47de3484610b4c67a87dbe3c92d9145223311ee71f",
       "download_count": 6,
-      "created_at": "2026-12-22T21:51:11Z",
-      "updated_at": "2026-12-22T21:51:19Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_darwin_all.tar.gz"
+      "created_at": "2026-12-23T21:07:49Z",
+      "updated_at": "2026-12-23T21:07:54Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_darwin_all.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924129552",
-      "id": 924129552,
-      "node_id": "RA_kwDOC9pON843FRkQ",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930463267",
+      "id": 930463267,
+      "node_id": "RA_kwDOC9pON843db4j",
       "name": "kots_linux_amd64.tar.gz",
       "label": "",
       "uploader": {
@@ -209,17 +209,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 64115182,
-      "digest": "sha256:2e66b39a23ada60bb4acebb109a5385e16762992187c2057b2fcf3fce06b54e1",
-      "download_count": 1268,
-      "created_at": "2026-12-22T21:51:11Z",
-      "updated_at": "2026-12-22T21:51:14Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_amd64.tar.gz"
+      "size": 64116601,
+      "digest": "sha256:f2eb34d0e09bbe5b2186e7bccb710882b0deaab25c661db0f52e9fc64a2b981b",
+      "download_count": 953,
+      "created_at": "2026-12-23T21:07:48Z",
+      "updated_at": "2026-12-23T21:07:54Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_amd64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/924129549",
-      "id": 924129549,
-      "node_id": "RA_kwDOC9pON843FRkN",
+      "url": "https://api.github.com/repos/replicatedhq/kots/releases/assets/930463269",
+      "id": 930463269,
+      "node_id": "RA_kwDOC9pON843db4l",
       "name": "kots_linux_arm64.tar.gz",
       "label": "",
       "uploader": {
@@ -245,15 +245,15 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 58530486,
-      "digest": "sha256:e60a6812f32fa81f68f09c6db3c04ad0c456c4ab871eaa10c4960008e06d6475",
-      "download_count": 5,
-      "created_at": "2026-12-22T21:51:11Z",
-      "updated_at": "2026-12-22T21:51:14Z",
-      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_arm64.tar.gz"
+      "size": 58527186,
+      "digest": "sha256:6febcf9bd8695b059ae7a0b77dc16196df4128bebc6f2703c2415c60ff44d3dd",
+      "download_count": 7,
+      "created_at": "2026-12-23T21:07:48Z",
+      "updated_at": "2026-12-23T21:07:51Z",
+      "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_arm64.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/replicatedhq/kots/tarball/v1.134.8",
-  "zipball_url": "https://api.github.com/repos/replicatedhq/kots/zipball/v1.134.8",
-  "body": "## Changelog\n* 2f069063d chore: bump Troubleshoot to v0.135.2 (#6229)\n* 4f741569a chore: bump Troubleshoot to v0.135.0 (#6225)\n\n"
+  "tarball_url": "https://api.github.com/repos/replicatedhq/kots/tarball/v1.134.9",
+  "zipball_url": "https://api.github.com/repos/replicatedhq/kots/zipball/v1.134.9",
+  "body": "## Changelog\n* 44411c91c Preserve disabled checksums when saving Other S3 snapshot settings (#6230)\n\n"
 }
