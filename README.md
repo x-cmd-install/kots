@@ -14,11 +14,11 @@ x install kots
 
 ## Code insight
 
-Total: **267,182** lines of code across **2455** files in the top 5 languages.
+Total: **267,236** lines of code across **2455** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 154,220 | 5,300 | 20,037 | 779 |
+| Go | 154,274 | 5,303 | 20,040 | 779 |
 | Yaml | 40,896 | 1,627 | 928 | 1380 |
 | Tsx | 23,398 | 349 | 1,576 | 103 |
 | Jsx | 19,782 | 101 | 1,088 | 114 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.134.8` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Latest**: `v1.134.9` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,29 +52,29 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 746 · **Merged PRs**: 4631 · **Open PRs**: 29 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10243
+- **Releases**: 747 · **Merged PRs**: 4632 · **Open PRs**: 29 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 11 | 25 | 0 | 0 | 19 |
-| last60d | 2026-10-24 | 9 | 29 | 26 | 0 | 2 | 37 |
-| 90d | 2026-09-24 | 10 | 46 | 28 | 0 | 2 | 58 |
-| last180d | 2026-06-26 | 24 | 140 | 29 | 0 | 2 | 163 |
-| 360d | 2025-12-28 | 33 | 299 | 29 | 0 | 3 | 365 |
-| last720d | 2025-01-02 | 68 | 809 | 29 | 3 | 7 | 822 |
+| 30d | 2026-11-24 | 5 | 12 | 25 | 0 | 0 | 20 |
+| last60d | 2026-10-25 | 10 | 30 | 26 | 0 | 1 | 38 |
+| 90d | 2026-09-25 | 11 | 46 | 28 | 0 | 2 | 59 |
+| last180d | 2026-06-27 | 24 | 139 | 29 | 0 | 2 | 164 |
+| 360d | 2025-12-29 | 34 | 300 | 29 | 0 | 3 | 366 |
+| last720d | 2025-01-03 | 68 | 809 | 29 | 3 | 7 | 819 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm-nominio.tar.gz) | 984.4 MiB | `native/unknown` |
-| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
-| [kots_1.134.8_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_1.134.8_checksums.txt) | 269 B | `other` |
-| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_darwin_all.tar.gz) | 118.7 MiB | `native/darwin/x64` |
-| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_amd64.tar.gz) | 61.1 MiB | `native/linux/x64` |
-| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.8/kots_linux_arm64.tar.gz) | 55.8 MiB | `native/linux/arm64` |
+| [kotsadm-nominio.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kotsadm-nominio.tar.gz) | 984.4 MiB | `native/unknown` |
+| [kotsadm.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kotsadm.tar.gz) | 1.1 GiB | `native/unknown` |
+| [kots_1.134.9_checksums.txt](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_1.134.9_checksums.txt) | 269 B | `other` |
+| [kots_darwin_all.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_darwin_all.tar.gz) | 118.8 MiB | `native/darwin/x64` |
+| [kots_linux_amd64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_amd64.tar.gz) | 61.1 MiB | `native/linux/x64` |
+| [kots_linux_arm64.tar.gz](https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_arm64.tar.gz) | 55.8 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:38:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:00Z._
