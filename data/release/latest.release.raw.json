@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1148475658,
       "digest": "sha256:4e1d6fad4271219fc79c1fa94e79107dbe02d16faaf4d1a0b849af16b109a9e8",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-23T21:14:28Z",
       "updated_at": "2026-12-23T21:15:10Z",
       "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kotsadm.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 124519185,
       "digest": "sha256:a29e241ca09f88b572ec9a47de3484610b4c67a87dbe3c92d9145223311ee71f",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-23T21:07:49Z",
       "updated_at": "2026-12-23T21:07:54Z",
       "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_darwin_all.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 64116601,
       "digest": "sha256:f2eb34d0e09bbe5b2186e7bccb710882b0deaab25c661db0f52e9fc64a2b981b",
-      "download_count": 953,
+      "download_count": 1929,
       "created_at": "2026-12-23T21:07:48Z",
       "updated_at": "2026-12-23T21:07:54Z",
       "browser_download_url": "https://github.com/replicatedhq/kots/releases/download/v1.134.9/kots_linux_amd64.tar.gz"
