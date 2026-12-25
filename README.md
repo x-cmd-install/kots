@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.134.9` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 747 · **Merged PRs**: 4632 · **Open PRs**: 29 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10244
+- **Releases**: 747 · **Merged PRs**: 4633 · **Open PRs**: 30 · **Closed issues**: 135 · **Open issues**: 109 · **Commits**: 10245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 5 | 12 | 25 | 0 | 0 | 20 |
-| last60d | 2026-10-25 | 10 | 30 | 26 | 0 | 1 | 38 |
-| 90d | 2026-09-25 | 11 | 46 | 28 | 0 | 2 | 59 |
-| last180d | 2026-06-27 | 24 | 139 | 29 | 0 | 2 | 164 |
-| 360d | 2025-12-29 | 34 | 300 | 29 | 0 | 3 | 366 |
-| last720d | 2025-01-03 | 68 | 809 | 29 | 3 | 7 | 819 |
+| 30d | 2026-11-25 | 4 | 12 | 26 | 0 | 0 | 22 |
+| last60d | 2026-10-26 | 10 | 31 | 27 | 0 | 1 | 40 |
+| 90d | 2026-09-26 | 11 | 46 | 29 | 0 | 2 | 61 |
+| last180d | 2026-06-28 | 24 | 140 | 30 | 0 | 2 | 166 |
+| 360d | 2025-12-30 | 34 | 300 | 30 | 0 | 3 | 368 |
+| last720d | 2025-01-04 | 68 | 807 | 30 | 3 | 7 | 819 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kots lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:00Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:01:29Z._
